@@ -6,8 +6,6 @@ subtitle: Ph.D. Student in Mechanical Engineering @ <a href="https://www.uga.edu
 
 profile:
   align: right
-  image: ID_ZX.jpg
-  image_circular: false # crops the image to make it circular
   more_info: >
     <p>Mobility Systems Control Lab</p>
     <p>200 D.W. Brooks Drive</p>
