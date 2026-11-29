@@ -54,6 +54,14 @@ body.sticky-bottom-footer {
   margin-bottom: 0.25rem;
 }
 
+.project-subsection {
+  font-size: 1.35rem;
+  margin-top: 1.5rem;
+  margin-bottom: 0.25rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid var(--global-divider-color);
+}
+
 .project-section-sub {
   color: var(--global-text-color-light);
   margin-bottom: 1rem;
