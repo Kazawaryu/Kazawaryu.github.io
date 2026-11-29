@@ -52,6 +52,15 @@
 - title: Research Projects
   type: time_table
   contents:
+    - title: Living Lab for Smart Intersections (Sponsored by Georgia Network for Electric Mobility, GNEM)
+      institution: MSC Lab, University of Georgia (Lead Student Researcher)
+      year: 04/2026 - Present
+      description:
+        - Lead a live smart-intersection testbed on the UGA campus that tracks every vehicle, bus, cyclist, and pedestrian in real time to measure safety, traffic, and signal performance
+        - Build the roadside sensing and data pipeline (panoramic traffic camera, V2X roadside unit, edge computer) feeding a lab server that detects and tracks road users on the campus map to about one meter
+        - Develop a dashboard for live view, replay, and analytics, including automatic capture of safety-critical conflicts (TTC, PET), turning-movement and pedestrian counts, and signal performance measures
+        - Apply live data to occupancy-based trajectory prediction, pedestrian-conflict driver warnings, simulation-based signal-timing evaluation, and transit signal priority
+
     - title: Traffic-State Reconstruction and Prediction under Partial Observability using Hybrid AI Learning and Traffic Flow Models
       institution: MSC Lab, University of Georgia
       year: 08/2025 - Present
