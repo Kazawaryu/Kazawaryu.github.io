@@ -1,0 +1,25 @@
+// GitHub Codespaces / Dev Container for previewing the site.
+// Open the repo in a Codespace: gems install on first start, then the
+// preview server (bin/serve) starts automatically on port 4000.
+{
+  "name": "Kazawaryu.github.io preview",
+  "image": "mcr.microsoft.com/devcontainers/ruby:3.2",
+  "features": {
+    // jekyll-jupyter-notebook needs `jupyter nbconvert` (same as the deploy workflow)
+    "ghcr.io/devcontainers/features/python:1": {}
+  },
+  "postCreateCommand": "pip install --user nbconvert && bundle install",
+  "postAttachCommand": "bin/serve",
+  "forwardPorts": [4000],
+  "portsAttributes": {
+    "4000": {
+      "label": "Site preview",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "customizations": {
+    "codespaces": {
+      "openFiles": ["_pages/about.md"]
+    }
+  }
+}
